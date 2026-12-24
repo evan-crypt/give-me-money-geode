@@ -1,0 +1,45 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"ios": "2.2091"
+	},
+	"id": "3devann-lab.give-me-money",
+	"name": "Give Me Money",
+	"version": "v1.0.0",
+	"developer": "3devann-lab",
+	"description": "Every button is behind a paywall. Parody mod, no real money is ever charged.",
+	"tags": ["joke", "interface"],
+	"resources": {
+		"files": ["resources/*.mp4"]
+	},
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"default": true,
+			"name": "Enabled",
+			"description": "Turns every paywall and ad on or off right away, no restart needed."
+		},
+		"video-ads": {
+			"type": "bool",
+			"default": true,
+			"name": "Video Ads",
+			"description": "Plays the video ad. The video has <cr>flashing colors</c>, so turn this off if you are sensitive to them."
+		},
+		"skip-time": {
+			"type": "int",
+			"default": 5,
+			"min": 0,
+			"max": 10,
+			"name": "Skip Delay",
+			"description": "Seconds before an ad can be skipped."
+		},
+		"death-ads": {
+			"type": "int",
+			"default": 5,
+			"min": 0,
+			"max": 100,
+			"name": "Deaths Per Ad",
+			"description": "Plays an ad after this many deaths in a level. 0 turns it off."
+		}
+	}
+}
